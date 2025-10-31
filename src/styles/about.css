@@ -1,0 +1,124 @@
+.about {
+  padding: 8rem 2rem;
+  background-color: var(--bg-primary);
+}
+
+.about-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.about-content-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  margin-bottom: 6rem;
+}
+
+.about-text-side {
+  display: flex;
+  flex-direction: column;
+}
+
+.about-title {
+  font-size: 3.5rem;
+  font-weight: 900;
+  margin-bottom: 2rem;
+  color: var(--accent-primary);
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.about-description {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.about-image-side {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-image {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px var(--shadow-lg);
+}
+
+.about-vision-section {
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+  padding: 4rem;
+  border-radius: 20px;
+  text-align: center;
+  border: 1px solid rgba(246, 62, 2, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+.about-vision-section::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(246, 62, 2, 0.08) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.about-vision-text {
+  font-size: 1.5rem;
+  color: var(--text-primary);
+  line-height: 1.8;
+  max-width: 1100px;
+  margin: 0 auto;
+  font-weight: 500;
+  position: relative;
+  z-index: 1;
+}
+
+[data-theme="dark"] .about-vision-text {
+  color: #ffffff;
+}
+
+@media (max-width: 968px) {
+  .about {
+    padding: 5rem 1.5rem;
+  }
+
+  .about-content-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .about-title {
+    font-size: 2.75rem;
+  }
+
+  .about-description {
+    font-size: 1rem;
+  }
+
+  .about-vision-section {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .about-vision-text {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .about-title {
+    font-size: 2.25rem;
+  }
+
+  .about-vision-text {
+    font-size: 1.05rem;
+  }
+}
