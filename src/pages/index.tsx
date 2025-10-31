@@ -5,6 +5,7 @@ import Header from "../components/Header";
 import Hero from "../components/Hero";
 import About from "../components/About";
 import Titles from "../components/Titles";
+import Blog from "../components/Blog";
 import Contact from "../components/Contact";
 import Footer from "../components/Footer";
 import "../styles/global.css";
@@ -18,6 +19,7 @@ const IndexPage: React.FC = () => {
           <Hero />
           <About />
           <Titles />
+          <Blog />
           <Contact />
         </main>
         <Footer />

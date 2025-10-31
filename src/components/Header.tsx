@@ -19,6 +19,7 @@ const Header: React.FC = () => {
           <a href="#home" className="nav-link">{t("nav.home")}</a>
           <a href="#about" className="nav-link">{t("nav.about")}</a>
           <a href="#titles" className="nav-link">{t("nav.titles")}</a>
+          <a href="#blog" className="nav-link">{t("nav.blog")}</a>
           <a href="#contact" className="nav-link">{t("nav.contact")}</a>
         </nav>
 

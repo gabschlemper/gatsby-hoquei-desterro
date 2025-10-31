@@ -2,12 +2,23 @@ import type { GatsbyConfig } from "gatsby";
 
 const config: GatsbyConfig = {
   siteMetadata: {
-    title: "Hoquei Desterro",
-    description: "A minimal Gatsby site",
-    siteUrl: "https://www.yourdomain.com",
+    title: "Hóquei Clube Desterro",
+    description: "Clube de Hóquei sobre a Grama de Florianópolis - 53 títulos e mais de 20 anos de história",
+    siteUrl: "https://www.hoqueidesterro.com.br",
   },
-  // Gatsby plugins will go here as you expand
-  plugins: [],
+  plugins: [
+    "gatsby-plugin-image",
+    "gatsby-plugin-sharp",
+    "gatsby-transformer-sharp",
+    {
+      resolve: "gatsby-source-sanity",
+      options: {
+        projectId: process.env.GATSBY_SANITY_PROJECT_ID || "jnm4yhjy",
+        dataset: process.env.GATSBY_SANITY_DATASET || "production",
+        watchMode: true,
+      },
+    },
+  ],
 };
 
 export default config;
